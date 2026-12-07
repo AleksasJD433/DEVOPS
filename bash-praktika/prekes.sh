@@ -2,7 +2,7 @@
 
 
 if [ $# -eq 0 ]; then
-	echo "Nera argumentu" >&2
+	echo "Naudojimas: pateik bent viena preke"
 	exit 2
 fi
 
